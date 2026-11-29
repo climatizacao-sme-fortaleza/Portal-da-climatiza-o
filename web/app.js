@@ -1812,10 +1812,11 @@ async function baixarFicha(fmt){
   const prev = { h: el.style.height, mh: el.style.maxHeight, ov: el.style.overflow };
   el.style.height = "auto"; el.style.maxHeight = "none"; el.style.overflow = "visible";
   try {
-    // escala 2 para nitidez, mas sem passar do teto de area de canvas do iOS (~16 MP)
-    const w = el.offsetWidth, h = el.scrollHeight; let scale = 2;
+    // escala alta para o texto fino sair nitido, mas sem passar do teto de area de
+    // canvas do iOS (~16 MP). Em ficha estreita (celular) cabe folga para 3x.
+    const w = el.offsetWidth, h = el.scrollHeight; let scale = 3;
     const MAXA = 16000000;
-    if (w * h * scale * scale > MAXA) scale = Math.max(1, Math.sqrt(MAXA / (w * h)));
+    if (w * h * scale * scale > MAXA) scale = Math.max(1.5, Math.sqrt(MAXA / (w * h)));
     const canvas = await html2canvas(el, {
       backgroundColor: "#ffffff", scale: scale, useCORS: true, imageTimeout: 15000,
       windowWidth: el.offsetWidth, windowHeight: el.scrollHeight
