@@ -714,6 +714,20 @@ h1 .thin{font-weight:400;color:rgba(255,255,255,.86)}
 .dr-dl-menu button:hover{background:color-mix(in srgb,var(--laranja) 9%,#fff);color:var(--laranja)}
 /* durante a captura, esconde os controles pra nao sairem na imagem/pdf */
 .drawer.exporting .dr-dl,.drawer.exporting .close{display:none!important}
+/* Export (PDF/imagem): na tela a ficha usa tons claros de proposito (discreto e
+   elegante), mas como imagem achatada/reduzida isso lava e fica dificil de ler.
+   Durante a captura (classe .exporting, removida logo depois) reforcamos o contraste
+   -- titulos de secao e rotulos mais escuros, valores quase pretos, tudo em opacidade
+   cheia. So vale no momento do export; a aparencia na tela nao muda. */
+.drawer.exporting *{opacity:1!important}
+.drawer.exporting .sect,.drawer.exporting .dr-cad .sect{color:#4C5A63!important}
+.drawer.exporting .kv .k,.drawer.exporting .empty,
+.drawer.exporting .os-card .os-meta,.drawer.exporting .os-card .os-tipo,
+.drawer.exporting .btu .chip,.drawer.exporting .prov,.drawer.exporting .prov-nota,
+.drawer.exporting .dr-sub-count,.drawer.exporting .dr-sub-tit,
+.drawer.exporting .exec-bloco .exec-h .gasto .lab{color:#3C4750!important}
+.drawer.exporting .kv .v,.drawer.exporting .btu .chip b{color:#14202A!important}
+.drawer.exporting .kv .v .prov{color:#3C4750!important}
 /* selo de periodo de climatizacao, em destaque no topo da ficha. Cor pelo periodo:
    verde (mais escuro = mais antigo) p/ climatizada; laranja p/ em processo; neutro a iniciar. */
 .dr-selo{display:inline-block;margin-bottom:14px;padding:7px 15px;border-radius:999px;
