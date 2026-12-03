@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T15:09-03:00",
+ "gerado_em": "2026-12-03T07:09-03:00",
  "origem": "planilha ao vivo",
  "fonte": "BASE MESTRA (512) — escopo COINF, exclui CRP e CAEE",
  "total": 512,
@@ -8582,7 +8582,7 @@
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
    "asCivil": "Nº O.S. NÃO DEFINIDA",
-   "asEletrica": null,
+   "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 313935.69,
    "valorEletrica": null,
    "valorTotal": 313935.69,
@@ -8618,11 +8618,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
-   "valorCivil": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "Nº O.S. NÃO DEFINIDA",
+   "valorCivil": 114121.72,
    "valorEletrica": null,
-   "valorTotal": null,
+   "valorTotal": 243658.52,
    "temExecucao": "NÃO"
   },
   {
