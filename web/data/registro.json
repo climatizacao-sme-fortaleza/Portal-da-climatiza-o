@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T09:17-03:00",
+ "gerado_em": "2026-12-15T01:58-03:00",
  "origem": "planilha ao vivo",
  "fonte": "BASE MESTRA (512) — escopo COINF, exclui CRP e CAEE",
  "total": 512,
@@ -5429,11 +5429,11 @@
    "matricula": 120,
    "possuiSubestacao": "NÃO",
    "potenciaAtual": null,
-   "necessitaSubestacao": "NAO",
-   "potenciaFutura": null,
+   "necessitaSubestacao": "NOVA",
+   "potenciaFutura": "150 KVA",
    "dataSolicitacaoSeinf": null,
    "estudoEletrico": "TEM",
-   "categoriaSubestacao": "liberada",
+   "categoriaSubestacao": "nova",
    "salaProfessores": "INSTALADA 2025",
    "obsSalaProfessores": null,
    "asCivil": "Nº O.S. NÃO DEFINIDA",
@@ -5476,8 +5476,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": null,
    "valorCivil": 11402.5,
-   "valorEletrica": null,
-   "valorTotal": 11402.5,
+   "valorEletrica": 67570.72,
+   "valorTotal": 78973.22,
    "temExecucao": "SIM"
   },
   {
@@ -14763,7 +14763,7 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
+   "valorEletrica": 67570.72,
    "valorTotal": null,
    "temExecucao": "NÃO"
   },
@@ -14800,8 +14800,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": null,
    "valorCivil": 46896.25,
-   "valorEletrica": null,
-   "valorTotal": 46896.25,
+   "valorEletrica": 67570.72,
+   "valorTotal": 114466.97,
    "temExecucao": "SIM"
   },
   {
@@ -16576,8 +16576,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": null,
    "valorCivil": 13335.74,
-   "valorEletrica": null,
-   "valorTotal": 13335.74,
+   "valorEletrica": 67570.72,
+   "valorTotal": 80906.46,
    "temExecucao": "SIM"
   },
   {
