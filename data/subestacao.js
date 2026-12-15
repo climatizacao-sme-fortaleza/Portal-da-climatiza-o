@@ -153,7 +153,7 @@ const SUBESTACAO = {
   "229":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"TEM"},
   "230":{p:"NÃO",pa:"",n:"NOVA",pf:"150 KVA",d:"17/03/2026",e:"FALTA"},
   "231":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"FALTA"},
-  "499":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"TEM"},
+  "499":{p:"NÃO",pa:"",n:"NOVA",pf:"150 KVA",d:"",e:"TEM"},
   "788":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"TEM"},
   "412":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"FALTA"},
   "581":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"TEM"},
