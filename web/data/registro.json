@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T12:37-03:00",
+ "gerado_em": "2026-12-15T13:41-03:00",
  "origem": "planilha ao vivo",
  "fonte": "BASE MESTRA (512) — escopo COINF, exclui CRP e CAEE",
  "total": 512,
@@ -478,11 +478,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
@@ -555,8 +555,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 163426.45,
-   "valorEletrica": null,
-   "valorTotal": 163426.45,
+   "valorEletrica": 256323.73,
+   "valorTotal": 419750.18,
    "temExecucao": "SIM"
   },
   {
@@ -737,11 +737,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
@@ -1071,10 +1071,10 @@
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
    "asCivil": "Nº O.S. NÃO DEFINIDA",
-   "asEletrica": null,
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": 131075.51,
-   "valorEletrica": null,
-   "valorTotal": 131075.51,
+   "valorEletrica": 186078,
+   "valorTotal": 317153.51,
    "temExecucao": "SIM"
   },
   {
@@ -1108,10 +1108,10 @@
    "salaProfessores": "CLIMATIZADA INSUFICIENTE",
    "obsSalaProfessores": null,
    "asCivil": "Nº O.S. NÃO DEFINIDA",
-   "asEletrica": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO COM SUBESTAÇÃO",
    "valorCivil": 376918.99,
-   "valorEletrica": null,
-   "valorTotal": 376918.99,
+   "valorEletrica": 256323.73,
+   "valorTotal": 633242.72,
    "temExecucao": "SIM"
   },
   {
@@ -2810,10 +2810,10 @@
    "salaProfessores": "CLIMATIZADA SEM VIDA ÚTIL",
    "obsSalaProfessores": null,
    "asCivil": null,
-   "asEletrica": null,
+   "asEletrica": "ORÇAMENTO COM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 256323.73,
+   "valorTotal": 256323.73,
    "temExecucao": "NÃO"
   },
   {
@@ -4031,10 +4031,10 @@
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
    "asCivil": null,
-   "asEletrica": null,
+   "asEletrica": "ORÇAMENTO COM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 256323.73,
+   "valorTotal": 256323.73,
    "temExecucao": "NÃO"
   },
   {
@@ -4070,8 +4070,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": null,
    "valorCivil": 129825.18,
-   "valorEletrica": null,
-   "valorTotal": 129825.18,
+   "valorEletrica": 256323.73,
+   "valorTotal": 386148.91,
    "temExecucao": "SIM"
   },
   {
@@ -4107,8 +4107,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 208025.39,
-   "valorEletrica": null,
-   "valorTotal": 208025.39,
+   "valorEletrica": 256323.73,
+   "valorTotal": 464349.12,
    "temExecucao": "SIM"
   },
   {
@@ -4142,10 +4142,10 @@
    "salaProfessores": "CLIMATIZADA EQUIPAMENTO DANIFICADO",
    "obsSalaProfessores": null,
    "asCivil": null,
-   "asEletrica": null,
+   "asEletrica": "ORÇAMENTO COM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 256323.73,
+   "valorTotal": 256323.73,
    "temExecucao": "NÃO"
   },
   {
@@ -4289,11 +4289,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
@@ -4363,11 +4363,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA INSUFICIENTE",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
@@ -5362,11 +5362,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
@@ -6214,10 +6214,10 @@
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
    "asCivil": "Nº O.S. NÃO DEFINIDA",
-   "asEletrica": null,
+   "asEletrica": "ORÇAMENTO COM SUBESTAÇÃO",
    "valorCivil": 121788.72,
-   "valorEletrica": null,
-   "valorTotal": 121788.72,
+   "valorEletrica": 256323.73,
+   "valorTotal": 378112.45,
    "temExecucao": "SIM"
   },
   {
@@ -7619,11 +7619,11 @@
    "categoriaSubestacao": "nova",
    "salaProfessores": "CLIMATIZADA",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
@@ -9470,10 +9470,10 @@
    "salaProfessores": "CLIMATIZADA INSUFICIENTE",
    "obsSalaProfessores": null,
    "asCivil": null,
-   "asEletrica": null,
+   "asEletrica": "ORÇAMENTO COM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 256323.73,
+   "valorTotal": 256323.73,
    "temExecucao": "NÃO"
   },
   {
@@ -10505,11 +10505,11 @@
    "categoriaSubestacao": "falta_estudo",
    "salaProfessores": "CLIMATIZADA SEM VIDA ÚTIL",
    "obsSalaProfessores": null,
-   "asCivil": null,
-   "asEletrica": null,
+   "asCivil": "Nº O.S. NÃO DEFINIDA",
+   "asEletrica": "ORÇAMENTO SEM SUBESTAÇÃO",
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 186078,
+   "valorTotal": 186078,
    "temExecucao": "NÃO"
   },
   {
