@@ -194,7 +194,7 @@ const SUBESTACAO = {
   "270":{p:"SIM",pa:"75 KVA",n:"NAO",pf:"",d:"",e:"TEM"},
   "271":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"TEM"},
   "272":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"FALTA"},
-  "273":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"TEM"},
+  "273":{p:"NÃO",pa:"",n:"NAO",pf:"",d:"",e:"FALTA"},
   "274":{p:"SIM",pa:"75 KVA",n:"NAO",pf:"",d:"",e:"TEM"},
   "275":{p:"SIM",pa:"75 KVA",n:"NAO",pf:"",d:"",e:"TEM"},
   "125":{p:"NÃO",pa:"",n:"NOVA",pf:"112,5 KVA",d:"17/03/2026",e:"TEM"},
