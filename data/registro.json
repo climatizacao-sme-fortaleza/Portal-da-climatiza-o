@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T07:09-03:00",
+ "gerado_em": "2026-12-16T15:52-03:00",
  "origem": "planilha ao vivo",
  "fonte": "BASE MESTRA (512) — escopo COINF, exclui CRP e CAEE",
  "total": 512,
@@ -74,8 +74,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": 0,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -111,8 +111,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 63062.52,
-   "valorEletrica": null,
-   "valorTotal": 63062.52,
+   "valorEletrica": 213291.6,
+   "valorTotal": 276354.12,
    "temExecucao": "NÃO"
   },
   {
@@ -185,8 +185,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 107914.56,
-   "valorEletrica": null,
-   "valorTotal": 107914.56,
+   "valorEletrica": 213291.6,
+   "valorTotal": 321206.16,
    "temExecucao": "NÃO"
   },
   {
@@ -1221,8 +1221,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -1924,8 +1924,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": null,
    "valorCivil": 131693.56,
-   "valorEletrica": null,
-   "valorTotal": 131693.56,
+   "valorEletrica": 213291.6,
+   "valorTotal": 344985.16,
    "temExecucao": "SIM"
   },
   {
@@ -2701,8 +2701,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -3885,8 +3885,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 284629.16,
+   "valorTotal": 284629.16,
    "temExecucao": "NÃO"
   },
   {
@@ -4403,8 +4403,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -4551,8 +4551,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -5106,8 +5106,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": null,
    "valorCivil": 26294.17,
-   "valorEletrica": null,
-   "valorTotal": 26294.17,
+   "valorEletrica": 213291.6,
+   "valorTotal": 239585.77,
    "temExecucao": "NÃO"
   },
   {
@@ -5143,8 +5143,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -5957,8 +5957,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -6327,8 +6327,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 103822.47,
-   "valorEletrica": null,
-   "valorTotal": 103822.47,
+   "valorEletrica": 213291.6,
+   "valorTotal": 317114.07,
    "temExecucao": "NÃO"
   },
   {
@@ -6549,8 +6549,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -7104,8 +7104,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -7141,8 +7141,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 113527.2,
-   "valorEletrica": null,
-   "valorTotal": 113527.2,
+   "valorEletrica": 213291.6,
+   "valorTotal": 326818.8,
    "temExecucao": "SIM"
   },
   {
@@ -8029,8 +8029,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -8288,8 +8288,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 284629.16,
+   "valorTotal": 284629.16,
    "temExecucao": "NÃO"
   },
   {
@@ -8325,8 +8325,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -8362,8 +8362,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 95052.55,
-   "valorEletrica": null,
-   "valorTotal": 95052.55,
+   "valorEletrica": 213291.6,
+   "valorTotal": 308344.15,
    "temExecucao": "NÃO"
   },
   {
@@ -8399,8 +8399,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -9139,8 +9139,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -9287,8 +9287,8 @@
    "asCivil": null,
    "asEletrica": null,
    "valorCivil": null,
-   "valorEletrica": null,
-   "valorTotal": null,
+   "valorEletrica": 213291.6,
+   "valorTotal": 213291.6,
    "temExecucao": "NÃO"
   },
   {
@@ -13727,8 +13727,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 160465.19,
-   "valorEletrica": null,
-   "valorTotal": 160465.19,
+   "valorEletrica": 213291.6,
+   "valorTotal": 373756.79,
    "temExecucao": "NÃO"
   },
   {
@@ -15022,8 +15022,8 @@
    "asCivil": "Nº O.S. NÃO DEFINIDA",
    "asEletrica": "Nº O.S. NÃO DEFINIDA",
    "valorCivil": 78762.62,
-   "valorEletrica": null,
-   "valorTotal": 78762.62,
+   "valorEletrica": 213291.6,
+   "valorTotal": 292054.22,
    "temExecucao": "SIM"
   },
   {
