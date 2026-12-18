@@ -1,3 +1,3 @@
 // Gerado pelo importador - NAO editar a mao.
 // Momento da ultima verificacao contra a planilha (leitura aprovada na validacao).
-window.ATUALIZADO_EM = {"iso": "2026-12-17T21:56-03:00", "texto": "17/12/2026 às 21:56", "origem": "planilha ao vivo"};
+window.ATUALIZADO_EM = {"iso": "2026-12-17T23:08-03:00", "texto": "17/12/2026 às 23:08", "origem": "planilha ao vivo"};
