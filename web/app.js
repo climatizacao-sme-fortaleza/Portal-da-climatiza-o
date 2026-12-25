@@ -561,7 +561,7 @@ function passaFiltroGeo(e) {
 // Combina anos livremente: {2025,2026} = "de 2025 a 2026"; {antes,2025} = "antes e 2025";
 // {antes,2025,2026} = "ate 2026". A ordem da sequencia esta em ORD_PERIODO.
 let periodosAtivos = new Set();
-const ORD_PERIODO = { "antes": 0, "2025": 1, "2026": 2, "2027/2028": 3 };
+const ORD_PERIODO = { "antes": 0, "2025": 1, "2026": 2, "2027/2028": 3, "2027": 3, "2028": 4 };
 // grupos do funil (bucket) ativos: subconjunto de "iniciar" | "pipeline" | "parc" | "clim".
 // Conjunto VAZIO = "Todos". Filtra mapa/lista por bucket; o FUNIL nao filtra mais (so abre a lista).
 let bucketsAtivos = new Set();
@@ -571,6 +571,10 @@ let tipoClimModo = "ambas";
 // faixa do funil com a lista de unidades aberta (expandida). NAO filtra o mapa, so mostra a lista.
 let funilExpandido = null;
 const PERIODO = {};
+// PERIODO[sge] continua sendo a PARTICAO historica (antes/2025/2026/2027-2028):
+// o ano em que a climatizacao comecou. As planejadas-mas-nao-iniciadas de 2026
+// seguem em "2026" aqui (por isso o filtro 2026 continua 117). O balde do que FALTA
+// (a iniciar) e tratado a parte, no filtro 2027/2028 -> ver passaPeriodo/anoSobra.
 function periodoDaEscola(e) {
   const arr = EXECUCAO[e.sge] || [];
   const has01 = arr.some(x => String(x.etapa || "").trim().toUpperCase().startsWith("ETAPA 01"));
@@ -581,10 +585,84 @@ function periodoDaEscola(e) {
   if (b === "clim" || b === "parc") return "antes";   // climatizada/parcial sem exec 25/26
   return "2027/2028";                                  // a iniciar futuras (planejadas)
 }
-function montaPeriodos() { for (const e of ESCOLAS) PERIODO[e.sge] = periodoDaEscola(e); }
+// "Ano corrente" do portal. Normalmente o ano do relogio (vira 2027 sozinho em
+// 01/01/2027, 2028 em 01/01/2028). So para teste/demonstracao pode ser forcado com
+// ?anoPortal=2027 na URL ou window.__ANO_PORTAL__ — nunca mexe no dado, so na visao.
+function anoPortal() {
+  try {
+    const q = parseInt(new URLSearchParams(location.search).get("anoPortal"), 10);
+    if (q >= 2025 && q <= 2035) return q;
+  } catch (e) {}
+  if (typeof window !== "undefined" && window.__ANO_PORTAL__) return Number(window.__ANO_PORTAL__);
+  return new Date().getFullYear();
+}
+// Lista ESTAVEL (ordenada por SGE) das unidades ainda "a iniciar" = o que FALTA (a sobra).
+// Recalculada em montaPeriodos(): como depende do status, encolhe sozinha conforme as
+// unidades saem do "a iniciar" — e a divisao metade/metade acompanha.
+let _pendentesSobra = [];
+function ehPendente(e) { return bucket(e.status) === "iniciar"; }
+// Ano da sobra de uma unidade a iniciar, quando o portal ja esta em 2027+:
+// 1) se a planilha trouxer o ano real por unidade (e.anoPrevisto), usa ele;
+// 2) senao, estimativa: metade pra 2027, metade pra 2028, estavel por ordem de SGE,
+//    sobre o que AINDA falta (divide o pendente atual por dois);
+// 3) de 2028 em diante, tudo que sobra vai pra 2028 (rollover do que nao saiu em 2027).
+function anoSobra(e) {
+  const real = String(e.anoPrevisto || "").trim();
+  if (real === "2027" || real === "2028") return real;
+  if (anoPortal() >= 2028) return "2028";
+  const i = _pendentesSobra.indexOf(String(e.sge));
+  const metade = Math.ceil(_pendentesSobra.length / 2);
+  return (i >= 0 && i < metade) ? "2027" : "2028";
+}
+// true se a divisao 2027/2028 esta sendo estimada (sem ano real na planilha para todas)
+function sobraEhEstimada() {
+  return anoPortal() >= 2027 &&
+    ESCOLAS.some(e => ehPendente(e) && !["2027","2028"].includes(String(e.anoPrevisto || "").trim()));
+}
+function montaPeriodos() {
+  _pendentesSobra = ESCOLAS.filter(ehPendente)
+    .map(e => String(e.sge))
+    .sort((a, b) => (parseInt(a, 10) || 0) - (parseInt(b, 10) || 0));
+  for (const e of ESCOLAS) PERIODO[e.sge] = periodoDaEscola(e);
+}
+// Monta os botoes do filtro de periodo conforme o ano corrente. Ate 2026: um botao
+// "2027/2028". Em 2027: dois botoes "2027" e "2028" (sobra dividida). Em 2028+: so "2028".
+// Os botoes futuros ganham " *" (estimativa) enquanto a planilha nao trouxer o ano real.
+function montaBotoesPeriodo() {
+  const row = document.getElementById("f-periodo");
+  if (!row) return;
+  const y = anoPortal();
+  let futuros;
+  if (y <= 2026) futuros = [["2027/2028", "2027/2028", false]];
+  else if (y === 2027) futuros = [["2027", "2027", true], ["2028", "2028", true]];
+  else futuros = [["2028", "2028", true]];
+  const est = sobraEhEstimada();
+  const btns = [
+    '<button type="button" class="on" data-p="all">Todos</button>',
+    '<button type="button" data-p="antes">Antes de 2025</button>',
+    '<button type="button" data-p="2025">2025</button>',
+    '<button type="button" data-p="2026">2026</button>'
+  ];
+  for (const [v, rot, futuro] of futuros) {
+    const marca = (futuro && est) ? " *" : "";
+    const tit = (futuro && est) ? ' title="Divisão estimada (metade do que falta por ano) — ajustável pela planilha mestra"' : "";
+    btns.push('<button type="button" data-p="' + v + '"' + tit + ">" + rot + marca + "</button>");
+  }
+  row.innerHTML = btns.join("");
+}
 function passaPeriodo(e) {
   if (!periodosAtivos.size) return true;            // vazio = Todos
-  return periodosAtivos.has(PERIODO[e.sge]);        // mostra os periodos marcados
+  const pend = ehPendente(e);
+  for (const p of periodosAtivos) {
+    if (p === "2027/2028") {                         // balde unico (ate 2026): TUDO que falta
+      if (pend) return true;
+    } else if (p === "2027" || p === "2028") {        // anos separados (2027+): a sobra, metade/metade
+      if (pend && anoSobra(e) === p) return true;
+    } else if (PERIODO[e.sge] === p) {                // antes / 2025 / 2026: particao historica
+      return true;
+    }
+  }
+  return false;
 }
 // Corte ACUMULADO usado pelos NUMEROS (rosca, balao, tamanho): vale ate o periodo
 // MAIS RECENTE que estiver marcado. Ex.: marcando 2025 e 2026, acumula antes+2025+2026.
@@ -1658,6 +1736,7 @@ function init(){
   ["sel-distrito","sel-bairro"].forEach(id =>
     document.getElementById(id).addEventListener("change", aplicaFiltros));
   // Periodo: chips de MULTIPLA escolha (com atalho de intervalo no Shift).
+  montaBotoesPeriodo();   // troca 2027/2028 -> 2027/2028 conforme o ano corrente
   ligaFiltroMulti("f-periodo", "p", periodosAtivos, true);
   // Status geral: barrinha com caixinhas de marcar.
   ligaStatusMulti();
